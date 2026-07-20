@@ -18,6 +18,9 @@ __pycache__/
 # VS Code local settings
 .vscode/
 
+# Local deployment script
+update.sh
+
 # Large video files
 docs/assets/videos/04kakushin-e-full.wmv
 docs/assets/videos/03kakushin-e-digest.wmv
