@@ -1,0 +1,23 @@
+# MkDocs generated site
+site/
+
+# Backup and test directories
+backup/
+notes_backup/
+test_run/
+test_run-v2/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code local settings
+.vscode/
+
+# Large video files
+docs/assets/videos/04kakushin-e-full.wmv
+docs/assets/videos/03kakushin-e-digest.wmv
