@@ -6,6 +6,7 @@ backup/
 notes_backup/
 test_run/
 test_run-v2/
+ppt/
 
 # macOS
 .DS_Store

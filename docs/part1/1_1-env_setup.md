@@ -1,5 +1,5 @@
 
-# 1.1 Python and Unix Shell
+# 1.2 Environmental Setup
 
 
 ---
