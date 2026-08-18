@@ -8,10 +8,12 @@
 
 After completing this lecture, students should be able to:
 
-- understand the main concept
-- interpret the governing equation
-- run the provided Python scripts
-- analyze the simulation results
+- Understand the concept of the seasonal cycle in surface air temperature
+- Interpret the parameters of a mathematical model representing the seasonal cycle
+- Estimate model parameters from observed temperature data
+- Run a Python script to simulate the seasonal temperature cycle
+- Analyze the simulation results and evaluate model performance using RMSE
+- Develop and evaluate a simple mathematical model of the observed seasonal temperature cycle.
 
 ---
 

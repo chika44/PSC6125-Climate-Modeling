@@ -9,41 +9,96 @@
 
 After completing this lecture, students should be able to:
 
-- understand the main concept
-- interpret the governing equation
-- run the provided Python scripts
-- analyze the simulation results
+- Understand the decomposition of observed temperature into climatology, external forcing, and internal variability.
+- Interpret the physical meaning of the seasonal cycle, linear trend, and residual variability.
+- Estimate seasonal and linear-trend parameters using least-squares methods and polynomial fitting.
+- Run Python scripts to process observational data and simulate soil-temperature variability.
+- Analyze soil-temperature observations by removing the seasonal cycle and trend and examining variability across different time scales.
 
 ---
 
 ## Concept
 
-Explain the scientific idea and its physical interpretation.
+Previously, we decomposed observed temperature into a **climatological
+mean** and an **anomaly**:
 
-Describe why this concept is important in climate modeling and how it relates to the larger course.
+\[ T = `\overline{T}`{=tex} + T' \]
+
+where:
+
+-   (T): observed temperature
+-   (`\overline{T}`{=tex}): climatological temperature
+-   (T'): temperature anomaly
+
+Temperature anomalies can be further separated into variability
+associated with **external forcing** and **internal variability**:
+
+\[ T' = T\_{`\mathrm{ext}`{=tex}} + T\_{`\mathrm{int}`{=tex}} \]
+
+Therefore,
+
+\[ `\boxed{
+T = T_{\mathrm{clm}} + T_{\mathrm{ext}} + T_{\mathrm{int}}
+}`{=tex} \]
+
+where:
+
+-   (T\_{`\mathrm{clm}`{=tex}}): climatological seasonal cycle
+-   (T\_{`\mathrm{ext}`{=tex}}): externally forced change, approximated
+    here by a long-term trend
+-   (T\_{`\mathrm{int}`{=tex}}): internal variability remaining after
+    removing the climatology and trend
+
+This decomposition provides a simple framework for separating different
+sources of observed temperature variability.
+
 
 ---
 
 ## Model / Equation
 
-Present the key equation or model used in this lecture.
 
-Example:
+We approximate the climatological seasonal cycle using the cosine
+function introduced previously:
 
-$$
-\frac{dT}{dt} = F
-$$
+\[ T\_{`\mathrm{clm}`{=tex}}(t) = a`\cos[\omega(t-\phi)]`{=tex}+b \]
 
-Explain the variables and parameters used in the equation.
+We then represent the externally forced component using a linear trend:
+
+\[ T\_{`\mathrm{ext}`{=tex}}(t)=ct \]
+
+Combining these components gives:
+
+\[ T(t) = a`\cos[\omega(t-\phi)]`{=tex}+b +ct
++T\_{`\mathrm{int}`{=tex}}(t) \]
+
+or
+
+\[ `\boxed{
+T(t)=T_{\mathrm{clm}}(t)+T_{\mathrm{ext}}(t)+T_{\mathrm{int}}(t)
+}`{=tex} \]
+
+The internal variability can therefore be estimated as the residual:
+
+\[ `\boxed{
+T_{\mathrm{int}}(t)
+=
+T(t)-T_{\mathrm{clm}}(t)-T_{\mathrm{ext}}(t)
+}`{=tex} \]
+
+where:
+
+-   (a): amplitude of the seasonal cycle
+-   (`\omega`{=tex}): angular frequency of the annual cycle
+-   (`\phi`{=tex}): phase, representing the timing of the seasonal cycle
+-   (b): mean background temperature
+-   (c): linear trend coefficient
+-   (t): time
+-   (T\_{`\mathrm{int}`{=tex}}(t)): residual/internal variability
 
 
-$$
-T_{cycle}(t) = a_0 \cos\bigl(\omega (t - \phi)\bigr) + b_0
-$$
 
-$$
-T_{trend}(t) = c_0 t + d_0
-$$
+
 
 
 
