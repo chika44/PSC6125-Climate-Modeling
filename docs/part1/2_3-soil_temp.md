@@ -13,7 +13,7 @@ After completing this lecture, students should be able to:
 - Interpret the physical meaning of the seasonal cycle, linear trend, and residual variability.
 - Estimate seasonal and linear-trend parameters using least-squares methods and polynomial fitting.
 - Run Python scripts to process observational data and simulate soil-temperature variability.
-- Analyze soil-temperature observations by removing the seasonal cycle and trend and examining variability across different time scales.
+- Analyze soil-temperature observations by removing the seasonal cycle and trend and examining internal variability across different time scales.
 
 ---
 
@@ -22,31 +22,31 @@ After completing this lecture, students should be able to:
 Previously, we decomposed observed temperature into a **climatological
 mean** and an **anomaly**:
 
-\[ T = `\overline{T}`{=tex} + T' \]
+\[ T = \overline{T} + T' \]
 
 where:
 
--   (T): observed temperature
--   (`\overline{T}`{=tex}): climatological temperature
--   (T'): temperature anomaly
+-   $T$: observed temperature
+-   $\overline{T}$: climatological temperature
+-   $T'$: temperature anomaly
 
 Temperature anomalies can be further separated into variability
 associated with **external forcing** and **internal variability**:
 
-\[ T' = T\_{`\mathrm{ext}`{=tex}} + T\_{`\mathrm{int}`{=tex}} \]
+\[ T' = T_{\mathrm{ext}} + T_{\mathrm{int}} \]
 
 Therefore,
 
-\[ `\boxed{
+\[ \boxed{
 T = T_{\mathrm{clm}} + T_{\mathrm{ext}} + T_{\mathrm{int}}
-}`{=tex} \]
+} \]
 
 where:
 
--   (T\_{`\mathrm{clm}`{=tex}}): climatological seasonal cycle
--   (T\_{`\mathrm{ext}`{=tex}}): externally forced change, approximated
+-   $T_{\mathrm{clm}}$: climatological seasonal cycle
+-   $T_{\mathrm{ext}}$: externally forced change, approximated
     here by a long-term trend
--   (T\_{`\mathrm{int}`{=tex}}): internal variability remaining after
+-   $T_{\mathrm{int}}$: internal variability remaining after
     removing the climatology and trend
 
 This decomposition provides a simple framework for separating different
@@ -61,40 +61,39 @@ sources of observed temperature variability.
 We approximate the climatological seasonal cycle using the cosine
 function introduced previously:
 
-\[ T\_{`\mathrm{clm}`{=tex}}(t) = a`\cos[\omega(t-\phi)]`{=tex}+b \]
+\[ T_{\mathrm{clm}}(t) = a \cos[\omega(t-\phi)]+b \]
 
 We then represent the externally forced component using a linear trend:
 
-\[ T\_{`\mathrm{ext}`{=tex}}(t)=ct \]
+\[ T_{\mathrm{ext}}(t)=ct \]
 
 Combining these components gives:
 
-\[ T(t) = a`\cos[\omega(t-\phi)]`{=tex}+b +ct
-+T\_{`\mathrm{int}`{=tex}}(t) \]
+\[ T(t) = a \cos[\omega(t-\phi)]+b +ct +T_{\mathrm{int}}(t) \]
 
 or
 
-\[ `\boxed{
+\[ \boxed{
 T(t)=T_{\mathrm{clm}}(t)+T_{\mathrm{ext}}(t)+T_{\mathrm{int}}(t)
-}`{=tex} \]
+} \]
 
 The internal variability can therefore be estimated as the residual:
 
-\[ `\boxed{
+\[ \boxed{
 T_{\mathrm{int}}(t)
 =
 T(t)-T_{\mathrm{clm}}(t)-T_{\mathrm{ext}}(t)
-}`{=tex} \]
+} \]
 
 where:
 
--   (a): amplitude of the seasonal cycle
--   (`\omega`{=tex}): angular frequency of the annual cycle
--   (`\phi`{=tex}): phase, representing the timing of the seasonal cycle
--   (b): mean background temperature
--   (c): linear trend coefficient
--   (t): time
--   (T\_{`\mathrm{int}`{=tex}}(t)): residual/internal variability
+-   $a$: amplitude of the seasonal cycle
+-   $\omega$: angular frequency of the annual cycle
+-   $\phi$: phase, representing the timing of the seasonal cycle
+-   $b$: mean background temperature
+-   $c$: linear trend coefficient
+-   $t$: time
+-   $T_{\mathrm{int}}(t)$: residual/internal variability
 
 
 
@@ -582,6 +581,7 @@ Complete the following tasks:
 1. **Analyze soil temperature at different depths**
 
    Use the Dugway dataset to extract soil temperature at:
+
    - 8 inches  
    - 20 inches  
    - 40 inches  
@@ -597,6 +597,7 @@ Complete the following tasks:
 3. **Interpret the results**
 
    Discuss how soil depth influences:
+
    - the strength of the seasonal cycle  
    - the timing (phase delay)  
    - the magnitude of variability  
@@ -604,6 +605,7 @@ Complete the following tasks:
 4. **Method comparison**
 
    Estimate the linear trend using:
+
    - the least-squares method (as in the exercise)  
    - a direct linear fitting method (e.g., `numpy.polyfit`)  
 

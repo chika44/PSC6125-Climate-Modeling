@@ -10,7 +10,7 @@ After completing this lecture, students should be able to:
 - interpret the physical meaning of the equatorial shallow-water equations
 - solve the equatorial shallow-water equations numerically
 - analyze numerical solutions of equatorial waves
-- distinguish among Kelvin, inertio-gravity, and Rossby waves
+- distinguish among Kelvin, inertia-gravity, and Rossby waves
 - interpret the meridional structure and propagation of equatorially trapped waves
 
 ---

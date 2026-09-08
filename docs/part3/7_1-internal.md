@@ -520,7 +520,7 @@ Questions:
 ---
 
 
-# Key Points
+## Key Points
 
 - The Lorenz model provides a simple representation of **internal climate variability**.
 - The climate model separates the numerical model, experiment configuration, and visualization scripts into different files.
@@ -534,7 +534,7 @@ Questions:
 
 ---
 
-# Homework
+## Homework
 
 Submit the following files generated during the exercises:
 
