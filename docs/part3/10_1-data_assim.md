@@ -378,9 +378,7 @@ The control simulation provides the **true climate state** in the perfect-model 
 
 Download the source-code archive,
 
-```text
-Model_src-v3.0.tar.gz
-```
+- [`Model_src-v3.0.tar.gz`](../codes/Model_src-v3.0.tar.gz)
 
 and extract it using
 
