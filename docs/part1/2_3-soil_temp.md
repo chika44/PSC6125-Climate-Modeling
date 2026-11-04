@@ -256,16 +256,9 @@ fin['temp'] = pd.to_numeric(
     fin['Soil Temperature Observed -4in (degF) Mean of Hourly Values']
 )
 
-set_titles_and_labels(
-    ax,
-    lefttitle=title_name,
-    righttitle=f'RMSE={rmse:.2f}°F',
-    xlabel='Time [days]',
-    ylabel='Soil Temperature [°F]',
-    lefttitlefontsize=14,
-    righttitlefontsize=12,
-    labelfontsize=10
-)
+ax.set_xlabel('Time [days]')
+ax.set_ylabel('Soil Temperature [°F]')
+ax.set_title(f'{title_name}\nRMSE = {rmse:.2f}°F')
 ```
 
 Run the code and examine the figure. Compare the temporal evolution of soil temperature with that of air temperature.  
